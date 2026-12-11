@@ -1,34 +1,48 @@
-# [PACKAGE_NAME] 
+# 389 DS BASE 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/389-ds-base)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+389 Directory Server (base)
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | x86_64       |   
+| Repository        | Extra       |
+| Upstream          | http://port389.org/       |   
+| License(s)        | GPL-3.0-only       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 6.9 MB       |   
+| Installed Sise    | 47.3 MB       |   
+| Last Buid         | 2026-12-01 20:05 UTC       |    
+| Last Updated      | 2026-12-01 20:53 UTC       |   
+| Signature Date    | 2026-12-01 20:47 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main                | Make                    | Optional | Check | Required |
+|---------------------|-------------------------|----------|-------|----------|
+| cracklib            | rust                    | cockpit  | None  | None     |
+| db5.3               | rustup                  |          |       |          |
+| icu                 | cmocka                  |          |       |          |
+| libevent            | doxygen                 |          |       |          |
+| lmdb                | nodejs                  |          |       |          |
+| net-snmp            | npm                     |          |       |          |
+| nspr                | python-argparse-manpage |          |       |          |
+| nss                 | python-build            |          |       |          |
+| openldap            | python-installer        |          |       |          |
+| pam                 | python-pip              |          |       |          |
+| python-argcomplete  | rsync                   |          |       |          |
+| python-cryptography | systemd                 |          |       |          |
+| python-dateutil     |                         |          |       |          |
+| python-ldap         |                         |          |       |          |
+| python-packaging    |                         |          |       |          |
 
 
 
